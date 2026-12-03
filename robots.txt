@@ -1,5 +1,10 @@
 User-agent: *
 Allow: /
 
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://onsecon2-oss.github.io/sitemap.xml
 Sitemap: https://onsecon2-oss.github.io/yujin-enc-website/sitemap.xml
 Sitemap: https://onsecon2-oss.github.io/miga-bang/sitemap.xml
+Sitemap: https://onsecon2-oss.github.io/luxus/sitemap.xml
